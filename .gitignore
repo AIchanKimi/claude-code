@@ -1,4 +1,1 @@
-node_modules/
-dist/
-cli
-cli-dev
+.DS_Store
